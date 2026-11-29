@@ -13,6 +13,9 @@
             sdl3
             sdl3-image
             sdl3-ttf
+            SDL2
+            SDL2_image
+            SDL2_ttf
             wayland
             libxkbcommon
             libdecor

@@ -24,6 +24,7 @@
         typst
         sl
         cowsay
+        wine
         usbutils
 
         # Chat
@@ -53,6 +54,7 @@
         mindustry
         supertuxkart
         benhsm-minesweeper
+        dolphin-emu
 
         # Dev
         gcc

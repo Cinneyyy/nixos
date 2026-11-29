@@ -30,3 +30,4 @@
 - rename accentPrimary to accent
 - close status bar menus when clicking elsewhere
 - make wifi password copyable
+- "now playing" popup

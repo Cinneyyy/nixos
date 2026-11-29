@@ -14,6 +14,10 @@ _:
                 y = "z";
 
                 capslock = "esc";
+
+                # rightshift = "rightshift";
+                # rightcontrol = "rightcontrol";
+                # rightmeta = "rightmeta";
             };
         };
     };
