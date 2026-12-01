@@ -34,6 +34,8 @@ _:
 
     nix.settings.experimental-features = "nix-command flakes";
 
+    security.polkit.enable = true;
+
     # Don't change!!
     system.stateVersion = "26.05";
 }

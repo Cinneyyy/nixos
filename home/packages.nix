@@ -47,6 +47,7 @@
         localsend
         thunderbird
         kdePackages.kolourpaint
+        gnome-disk-utility
 
         # Games
         prismlauncher

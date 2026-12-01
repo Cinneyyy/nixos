@@ -8,7 +8,6 @@ _:
                 "pablo",
                 "retrobox",
                 "retrobox", -- twice, for good measure
-                "sorbet",
                 "lunaperche",
                 "elflord",
                 "zaibatsu",
@@ -17,6 +16,7 @@ _:
                 "darkblue",
                 "slate",
                 "koehler",
+                --"sorbet",
                 --"murphy",
                 --"ron",
             };
