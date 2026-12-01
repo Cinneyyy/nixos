@@ -14,6 +14,11 @@
             url = "github:notashelf/nvf";
             inputs.nixpkgs.follows = "nixpkgs";
         };
+
+        # sable = {
+        #     url = "git+https://git.sable.moe/SableClient/sable-next";
+        #     inputs.nixpkgs.follows = "nixpkgs";
+        # };
     };
 
     outputs = {
@@ -21,24 +26,30 @@
         nixpkgs-unstable,
         home-manager,
         nvf,
+        # sable,
         ...
     }:
-    let
-        roslynOverlay = _: prev: {
-            inherit (import nixpkgs-unstable {
-                system = prev.stdenv.hostPlatform.system;
-            }) roslyn-ls;
-        };
-    in
-    {
-        nixosConfigurations = {
-            pc = nixpkgs.lib.nixosSystem {
+        let
+            roslynOverlay = _: prev: {
+                inherit (import nixpkgs-unstable {
+                    system = prev.stdenv.hostPlatform.system;
+                }) roslyn-ls;
+            };
+
+            username = import ./vars/username;
+
+            makeHostConfig = hostName: nixpkgs.lib.nixosSystem {
                 system = "x86_64-linux";
                 modules = [
-                    ./hosts/pc
+                    ./hosts/${hostName}/configuration
+                    ./hosts/${hostName}/hardware-configuration.nix
+                    ./system/common
                     home-manager.nixosModules.home-manager {
                         home-manager = {
-                            users.colin = import ./hosts/pc/home.nix;
+                            users.${username} = import ./hosts/${hostName}/home;
+                            # extraSpecialArgs = {
+                            #     inherit sable;
+                            # };
                             sharedModules = [
                                 nvf.homeModules.default
                             ];
@@ -51,25 +62,10 @@
                     }
                 ];
             };
-            laptop = nixpkgs.lib.nixosSystem {
-                system = "x86_64-linux";
-                modules = [
-                    ./hosts/laptop
-                    home-manager.nixosModules.home-manager {
-                        home-manager = {
-                            users.colin = import ./hosts/laptop/home.nix;
-                            sharedModules = [
-                                nvf.homeModules.default
-                            ];
-                        };
-                    }
-                    {
-                        nixpkgs.overlays = [
-                            roslynOverlay
-                        ];
-                    }
-                ];
+        in {
+            nixosConfigurations = {
+                pc = makeHostConfig "pc";
+                laptop = makeHostConfig "laptop";
             };
         };
-    };
 }
