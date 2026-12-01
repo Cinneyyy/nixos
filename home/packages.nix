@@ -24,6 +24,7 @@
         typst
         sl
         cowsay
+        wine
         usbutils
         wget
 
@@ -55,6 +56,7 @@
         mindustry
         supertuxkart
         benhsm-minesweeper
+        dolphin-emu
         (olympus.override {
             celesteWrapper = "steam-run";
         })

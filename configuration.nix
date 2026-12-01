@@ -14,6 +14,7 @@ _:
         ./modules/nix-ld.nix
         ./modules/bluetooth.nix
         ./modules/scanner.nix
+        ./modules/virtualisation.nix
     ];
 
     boot = {

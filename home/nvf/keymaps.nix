@@ -34,9 +34,15 @@ _:
         { mode = "n"; key = "<up>"; action = ":echo 'No, fuck you.'<cr>"; }
         { mode = "n"; key = "<down>"; action = ":echo 'No, fuck you.'<cr>"; }
 
-        # Misc. shortcuts
+        # Misc. shortcuts.
         { mode = "n"; key = "<space>tm"; action = ":Markview<cr>"; }
         { mode = "n"; key = "<space>tt"; action = ":TypstPreview<cr>"; }
         { mode = "n"; key = "<space>ts"; action = ":Screenkey<cr>"; }
+
+        # Delete parentheses without content.
+        { mode = "n"; key = "do("; action = "yi(va(p"; }
+        { mode = "n"; key = "do{"; action = "yi{va{p"; }
+        { mode = "n"; key = "do["; action = "yi[va[p"; }
+        { mode = "n"; key = "do<"; action = "yi<va<p"; }
     ];
 }

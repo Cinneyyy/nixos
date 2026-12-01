@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+_:
 
 {
     imports = [
@@ -15,6 +15,7 @@
         ./nvf
 
         ./cinny.nix
+        # ./sable.nix
 
         ./protonvpn.nix
         ./qbittorrent.nix

@@ -10,6 +10,8 @@
 - fix (firefox) shortcut now working with multiple windows
 - nix web apps
 - wallpaper only on empty screen
+- move modules/ to configuration/ and configuration.nix into configuration/default.nix
+- (laptop) hibernate
 
 # Quickshell
 - document all shortcuts / actions
@@ -30,3 +32,4 @@
 - rename accentPrimary to accent
 - close status bar menus when clicking elsewhere
 - make wifi password copyable
+- "now playing" popup

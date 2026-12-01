@@ -124,7 +124,7 @@ osExec("XF86AudioMute", "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", { locked =
 osExec("XF86AudioMute", "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", { locked = true, }, false)
 osExec("XF86AudioMicMute", "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", { locked = true, }, true)
 
--- Media controls (required playerctl).
+-- Media controls (requires playerctl).
 osExec("XF86AudioNext", "playerctl next", { locked = true, }, true)
 osExec("XF86AudioPrev", "playerctl previous", { locked = true, }, true)
 osExec("XF86AudioPause", "playerctl play-pause", { locked = true, }, true)
