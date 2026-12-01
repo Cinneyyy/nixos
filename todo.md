@@ -9,6 +9,7 @@
 - nix web apps
 - wallpaper only on empty screen
 - (laptop) hibernate
+- fix keychain issues
 
 # Quickshell
 - document all shortcuts / actions
