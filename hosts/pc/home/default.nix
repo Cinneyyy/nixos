@@ -1,7 +1,5 @@
 _: {
     imports = [
-        ../../../home/common
-
         ./hyprland
     ];
 

@@ -1,8 +1,6 @@
 _: {
     imports = [
-        ../../../home/common
-
-        ./packages.nix
+       ./packages.nix
         ./bash.nix
         ./hypridle
     ];

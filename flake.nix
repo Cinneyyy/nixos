@@ -42,6 +42,7 @@
                         home-manager = {
                             users.${username} = import ./hosts/${hostName}/home;
                             sharedModules = [
+                                ./home/common
                                 nvf.homeModules.default
                             ];
                         };
