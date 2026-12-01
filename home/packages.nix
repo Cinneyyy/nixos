@@ -26,6 +26,7 @@
         cowsay
         wine
         usbutils
+        wget
 
         # Chat
         discord
@@ -55,6 +56,9 @@
         supertuxkart
         benhsm-minesweeper
         dolphin-emu
+        (olympus.override {
+            celesteWrapper = "steam-run";
+        })
 
         # Dev
         gcc
