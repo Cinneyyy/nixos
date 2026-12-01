@@ -1,6 +1,4 @@
-_:
-
-{
+_: {
     programs.hyprlock = {
         enable = true;
         settings = {

@@ -14,11 +14,6 @@
             url = "github:notashelf/nvf";
             inputs.nixpkgs.follows = "nixpkgs";
         };
-
-        # sable = {
-        #     url = "git+https://git.sable.moe/SableClient/sable-next";
-        #     inputs.nixpkgs.follows = "nixpkgs";
-        # };
     };
 
     outputs = {
@@ -26,7 +21,6 @@
         nixpkgs-unstable,
         home-manager,
         nvf,
-        # sable,
         ...
     }:
         let
@@ -47,9 +41,6 @@
                     home-manager.nixosModules.home-manager {
                         home-manager = {
                             users.${username} = import ./hosts/${hostName}/home;
-                            # extraSpecialArgs = {
-                            #     inherit sable;
-                            # };
                             sharedModules = [
                                 nvf.homeModules.default
                             ];

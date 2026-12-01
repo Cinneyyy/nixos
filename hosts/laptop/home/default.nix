@@ -1,10 +1,11 @@
 _: {
     imports = [
-        ./../../../home/common
+        ../../../home/common
 
         ./packages.nix
         ./bash.nix
-        ./ssh.nix
         ./hypridle
     ];
+
+    home.stateVersion = "26.05";
 }

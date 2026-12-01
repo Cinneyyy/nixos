@@ -19,7 +19,8 @@
     ];
 
     home.file = {
-        ".config/hypr/hyprland".source = ./../dotfiles/.config/hypr/hyprland;
-        ".config/hypr/restore_hyprlock.sh".source = ./../dotfiles/.config/hypr/restore_hyprlock.sh;
+        ".config/hypr/hyprland".source = ./dotfiles/hyprland;
+        ".config/hypr/hyprland.lua".source = ./dotfiles/hyprland.lua;
+        ".config/hypr/restore_hyprlock.sh".source = ./dotfiles/restore_hyprlock.sh;
     };
 }

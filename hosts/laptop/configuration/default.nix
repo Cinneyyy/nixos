@@ -5,4 +5,8 @@ _: {
         ./lid.nix
         ./trackpoint.nix
     ];
+
+    networking.hostname = "laptop";
+
+    system.stateVersion = "26.05";
 }

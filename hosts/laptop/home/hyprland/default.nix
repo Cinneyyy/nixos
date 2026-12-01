@@ -3,5 +3,5 @@ _: {
         ./hypridle.nix
     ];
 
-    home.file.".config/hypr/host.lua".source = ./hypr/host.lua;
+    home.file.".config/hypr/host.lua".source = ./dotfiles/host.lua;
 }

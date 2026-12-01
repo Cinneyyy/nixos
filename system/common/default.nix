@@ -1,15 +1,15 @@
 _: {
     imports = [
-        ../hyprland
+        ../bootloader
+        ../user
         ../file-systems
-        ../virtualisation
+        ../keyboard
+        ../locale
         ../fonts
-
-        ../programs/vim
-        ../programs/steam
-        ../programs/firefox
-        ../programs/ausweisapp
-        ../programs/localsend
-        ../programs/nh
+        ../pipewire
+        ../home-manager
+        ../hyprland
+        ../programs/common
+        ../ld
     ];
 }

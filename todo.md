@@ -3,14 +3,11 @@
 - pixel measure tool
 - document all shortcuts / actions
 - declarative configs for steam (!!), whatsapp, discord, firefox/browser, signal
-- kitty fancy autocompletion
+- kitty fancy autocompletion // fish?
 - fix c and qml lsp
-- organize packages
 - nvim multicursor
-- fix (firefox) shortcut now working with multiple windows
 - nix web apps
 - wallpaper only on empty screen
-- move modules/ to configuration/ and configuration.nix into configuration/default.nix
 - (laptop) hibernate
 
 # Quickshell
