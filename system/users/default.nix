@@ -1,5 +1,5 @@
 _: let
-    username = import ../vars/username;
+    username = import ../../vars/username;
 in
 {
     users.users."${username}" = {

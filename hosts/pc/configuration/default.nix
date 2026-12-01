@@ -8,7 +8,7 @@ _: {
         ../../../system/programs/ausweisapp
     ];
 
-    networking.hostname = "pc";
+    networking.hostName = "pc";
 
     system.stateVersion = "26.05";
 }

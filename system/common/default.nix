@@ -1,7 +1,7 @@
 _: {
     imports = [
         ../bootloader
-        ../user
+        ../users
         ../file-systems
         ../keyboard
         ../locale
@@ -11,5 +11,6 @@ _: {
         ../hyprland
         ../programs/common
         ../ld
+        ../networking
     ];
 }

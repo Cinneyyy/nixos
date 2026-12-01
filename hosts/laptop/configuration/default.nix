@@ -6,7 +6,7 @@ _: {
         ./trackpoint.nix
     ];
 
-    networking.hostname = "laptop";
+    networking.hostName = "laptop";
 
     system.stateVersion = "26.05";
 }

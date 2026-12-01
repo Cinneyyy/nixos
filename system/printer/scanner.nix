@@ -1,5 +1,5 @@
 { pkgs, ... }: let
-    username = import ../vars/username;
+    username = import ../../vars/username;
 in {
     hardware.sane = {
         enable = true;
