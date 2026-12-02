@@ -1,5 +1,7 @@
 _: {
     imports = [
+        ./misc.nix
+
         ../bootloader
         ../users
         ../file-systems

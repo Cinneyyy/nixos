@@ -1,3 +1,3 @@
 _: {
-    home.file.".wallpapers".source = ./dotfiles/.wallpapers;
+    home.file.".theme/wallpapers".source = ./dotfiles/wallpapers;
 }

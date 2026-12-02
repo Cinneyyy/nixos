@@ -24,6 +24,7 @@ _: {
 
             pwease = "sudo ";
             kys = "hyprshutdown -t 'Shutting down...' -p 'shutdown now'";
+            sybau = "hyprshutdown -t 'Rebooting...' -p 'reboot'";
 
             dnr = "dotnet run";
             dnb = "dotnet build";

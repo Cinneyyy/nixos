@@ -1,8 +1,8 @@
 _: {
     imports = [
-       ./packages.nix
+        ./packages.nix
         ./bash.nix
-        ./hypridle
+        ./hyprland
     ];
 
     home.stateVersion = "26.05";

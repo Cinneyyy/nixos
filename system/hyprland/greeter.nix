@@ -10,20 +10,17 @@ in {
         enable = true;
         settings.default_session = {
             # laptop option: --battery?
-            # --user-menu?
-            # --user ${user}?
-            command = ''
-                ${pkgs.tuigreet}/bin/tuigreet
-                --time
-                --user-menu
-                --user '${username}'
-                --greeting ':3'
-                --asterisks
-                --asterisks-char '*'
-                --background 'doom'
-            '';
-            # command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd 'uwsm start hyprland-uwsm.desktop'";
             user = "greeter";
+            command = ""
+                + "${pkgs.tuigreet}/bin/tuigreet "
+                + "--time "
+                + "--user '${username}' "
+                + "--asterisks "
+                + "--asterisks-char '*' "
+                + "--background 'doom' "
+                + "--battery "
+                + "--greeting \"$(${./scripts/random_greeting.sh})\" "
+            ;
         };
     };
 }
