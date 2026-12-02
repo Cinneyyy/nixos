@@ -130,6 +130,9 @@ osExec("XF86AudioPrev", "playerctl previous", { locked = true, }, true)
 osExec("XF86AudioPause", "playerctl play-pause", { locked = true, }, true)
 osExec("XF86AudioPlay", "playerctl play-pause", { locked = true, }, true)
 
+osExec("XF86Launch8", "playerctl position 10-", { locked = true, }, true)
+osExec("XF86Launch9", "playerctl position 10+", { locked = true, }, true)
+
 -- Quickshell.
 osExec("Y", "qs ipc call notifications dismissAll")
 osExec("C", "qs ipc call volumeMixer toggle")

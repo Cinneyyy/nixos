@@ -14,5 +14,6 @@ _: {
         ../programs/common
         ../ld
         ../networking
+        ../preload
     ];
 }

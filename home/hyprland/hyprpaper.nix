@@ -9,7 +9,7 @@
             splash = false;
             wallpaper = {
                 monitor = "";
-                path = "~/.wallpapers/black.png";
+                path = "~/.theme/wallpapers/black.png";
                 fit_mode = "cover";
             };
         };
