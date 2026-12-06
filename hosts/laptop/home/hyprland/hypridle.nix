@@ -1,7 +1,7 @@
 { pkgs, ... }: {
     services.hypridle = {
         enable = true;
-        package = pkgs.hypridle; # TODO: is this needed?
+        package = pkgs.hypridle;
         settings = {
             general = {
                 ignore_dbus_inhibit = false;

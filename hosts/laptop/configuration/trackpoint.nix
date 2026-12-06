@@ -1,11 +1,12 @@
 _: {
     # see https://mynixos.com/nixpkgs/options/hardware.trackpoint
+    # TODO: fix this?
     hardware.trackpoint = {
-        enable = true; # disabled to see when this config actually does anything
-        device = "TPPS/2 Elan TrackPoint"; # TODO: im not sure tbh
+        enable = true;
+        device = "TPPS/2 Elan TrackPoint";
+        sensitivity = 50;
+        speed = 50;
         emulateWheel = true;
-        sensitivity = 1;#50;
-        speed = 1;#50;
-        press_to_select = false;
+        press_to_select = true;
     };
 }
