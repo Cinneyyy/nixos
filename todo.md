@@ -11,6 +11,7 @@
 - (laptop) hibernate
 - fix keychain issues
 - move tlp / hypridle / etc. out of host-specific configs and just import them there
+- file chooser/picker
 
 # Quickshell
 - document all shortcuts / actions

@@ -34,7 +34,7 @@ greetings=(
     'Ich bin halt die deutschen Würste gewohnt, die brauchen nicht so lange.'
     'Französisch Techno ist geil aber Franzosen sind Scheiße.'
     "Ich hab' noch nie Kraken gegessen."
-    "Ich weiß' nicht was Cornflakes sind."
+    "Ich weiß nicht was Cornflakes sind."
     'Warum spielt hier gerade Zombie and Plants?'
     'Alter Colin, ist dein Schwert lang!'
 
