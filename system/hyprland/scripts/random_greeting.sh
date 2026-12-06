@@ -3,7 +3,7 @@
 greetings=(
     # Shalom
     'Weihnachten ist nur Jesus, Silvester ist die Erde.'
-    'Hast du einen Dosenöffner.'
+    'Hast du einen Dosenöffner?'
     'Mir ist meine Dose mit Scheiße umgekippt.'
     'Warum heißt du nicht einfach Congel?'
     'Mecklenburg-Vorpohm.'
