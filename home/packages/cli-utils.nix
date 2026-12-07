@@ -9,6 +9,7 @@ pkgs: with pkgs; [
     diskus
     wev
     imagemagick
+    poppler-utils
 
     curl
     wget

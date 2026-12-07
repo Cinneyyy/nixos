@@ -11,6 +11,7 @@
 - (laptop) hibernate
 - fix keychain issues
 - move tlp / hypridle / etc. out of host-specific configs and just import them there
+- nvim, dont expand comment prefix on o/O
 - file chooser/picker
 
 # Quickshell
