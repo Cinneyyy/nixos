@@ -27,7 +27,7 @@ for i = 1, 9 do
         persistent = isPersistent,
     })
 
-    if i > 1 then
+    if i > 1 and i <= numWorkspaces then
         hl.workspace_rule({
             workspace = tostring(i),
             layout = "master",

@@ -9,17 +9,12 @@ in {
     services.greetd = {
         enable = true;
         settings.default_session = {
-            # laptop option: --battery?
             user = "greeter";
             command = ""
+                + "${./scripts/start-tuigreet.sh} "
                 + "${pkgs.tuigreet}/bin/tuigreet "
-                + "--time "
-                + "--user '${username}' "
-                + "--asterisks "
-                + "--asterisks-char '*' "
-                + "--background 'doom' "
-                + "--battery "
-                + "--greeting \"$(${./scripts/random_greeting.sh})\" "
+                + "${username} "
+                + "'uwsm start hyprland-uwsm.desktop' "
             ;
         };
     };

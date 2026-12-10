@@ -13,6 +13,8 @@
 - move tlp / hypridle / etc. out of host-specific configs and just import them there
 - nvim, dont expand comment prefix on o/O
 - file chooser/picker
+- nvim: rename file/dir without arrow keys to move.
+- fix greetd, nvf java
 
 # Quickshell
 - document all shortcuts / actions

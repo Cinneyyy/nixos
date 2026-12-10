@@ -2,7 +2,7 @@ local hl = hl
 
 hl.window_rule({
     match = {
-        title = "Steam Settings",
+        title = "Steam Settings|Select what to share",
     },
     float = true,
     center = true,

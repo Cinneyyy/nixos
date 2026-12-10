@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 
+tuigreet="$1"
+username="$2"
+session="$3"
+
 greetings=(
     # Shalom
     'Weihnachten ist nur Jesus, Silvester ist die Erde.'
@@ -44,4 +48,14 @@ greetings=(
     'Ich werde meine Bewerbung mit Wichse glasieren und zu Stein machen.'
 )
 
-echo "${greetings[$((RANDOM % ${#greetings[@]}))]}"
+greeting="${greetings[$((RANDOM % ${#greetings[@]}))]}"
+
+exec "$tuigreet" \
+    --cmd "$session"\
+    --time \
+    --user "$username" \
+    --asterisks \
+    --asterisks-char '*' \
+    --background 'doom' \
+    --battery \
+    --greeting "$greeting"

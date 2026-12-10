@@ -4,7 +4,7 @@
     };
 in {
     home.packages = with pkgs; [
-        gcr
+        gcr_4 # TODO: move elsewhere
     ];
 
     services.gnome-keyring.enable = true;
@@ -21,6 +21,7 @@ in {
             init.defaultBranch = "main";
             push.autoSetupRemote = true;
             pull.rebase = false;
+            core.editor = "nvim";
         };
     };
 }

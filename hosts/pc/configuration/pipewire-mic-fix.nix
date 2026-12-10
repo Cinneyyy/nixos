@@ -50,7 +50,6 @@
                 '';
             };
 
-
             pipewire-mic-fix = {
                 description = "I hate PipeWire.";
 
