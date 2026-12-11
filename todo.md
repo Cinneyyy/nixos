@@ -6,7 +6,6 @@
 - kitty fancy autocompletion // fish?
 - fix c and qml lsp
 - nvim multicursor
-- nix web apps
 - wallpaper only on empty screen
 - (laptop) hibernate
 - fix keychain issues
@@ -14,7 +13,8 @@
 - nvim, dont expand comment prefix on o/O
 - file chooser/picker
 - nvim: rename file/dir without arrow keys to move.
-- fix greetd, nvf java
+- fix nvf java
+- hyprland: fix cursor not being locked into game windows after update 🫩
 
 # Quickshell
 - document all shortcuts / actions

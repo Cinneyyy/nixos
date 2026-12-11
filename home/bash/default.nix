@@ -34,6 +34,14 @@ _: {
             ":3" = "sh -c 'cvlc ~/.config/quickshell/sounds/cats/$(($RANDOM%8)).mp3 --gain 0.33 --play-and-exit &> /dev/null & disown'";
         };
         bashrcExtra = ''
+            if [ "$EUID" -eq 0 ]; then
+                __prompt_color='\033[1;31m'
+            else
+                __prompt_color='\033[1;32m'
+            fi
+
+            PS1="\n\[$__prompt_color\][\t \u@\H \w]\$\[\033[0m\] "
+
             ffmeta() {
                 ffmpeg -i "$1" -c copy -metadata title="$2" -metadata comment="" "$3"
             }
