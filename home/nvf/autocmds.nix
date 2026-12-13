@@ -17,7 +17,7 @@
         # Set tab to 4 spaces regardless of file type.
         {
             event = [
-                "FileType"
+                "BufEnter"
             ];
             callback = lib.mkLuaInline ''
                 function ()
@@ -25,6 +25,20 @@
                     vim.opt_local.tabstop = 4
                     vim.opt_local.shiftwidth = 4
                     vim.opt_local.softtabstop = 4
+                end
+            '';
+        }
+
+        # Disable new-line comments.
+        {
+            event = [
+                "BufEnter"
+            ];
+            callback = lib.mkLuaInline ''
+                function ()
+                    vim.opt_local.formatoptions:remove "o"
+                    vim.opt_local.formatoptions:remove "r"
+                    vim.opt_local.formatoptions:remove "c"
                 end
             '';
         }
