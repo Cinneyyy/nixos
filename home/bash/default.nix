@@ -11,6 +11,7 @@ _: {
             lsl = "ls --color -plh";
 
             mkdir = "mkdir -p";
+            ".." = "cd ..";
 
             gadd = "git add .";
             gcommit = "git add . && git commit -m";
@@ -22,16 +23,14 @@ _: {
 
             nv = "nvim .";
             bashh = "nvim ~/.bash_history";
-            dc = "cd ..";
 
-            pwease = "sudo ";
             kys = "hyprshutdown -t 'Shutting down...' -p 'shutdown now'";
-            sybau = "hyprshutdown -t 'Rebooting...' -p 'reboot'";
+            stfu = "hyprshutdown -t 'Rebooting...' -p 'reboot'";
 
             dnr = "dotnet run";
             dnb = "dotnet build";
 
-            ":3" = "sh -c 'cvlc ~/.config/quickshell/sounds/cats/$(($RANDOM%8)).mp3 --gain 0.33 --play-and-exit &> /dev/null & disown'";
+            ":3" = "~/.theme/meow/play.sh";
         };
         bashrcExtra = ''
             if [ "$EUID" -eq 0 ]; then
