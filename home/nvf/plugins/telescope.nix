@@ -10,7 +10,7 @@
                     "bin/.*"
                     "obj/.*"
                     "lib/.*"
-                    "\.git/.*"
+                    ".git/.*"
                 ];
                 layout_config.horizontal.prompt_position = "bottom";
                 sorting_strategy = "descending";

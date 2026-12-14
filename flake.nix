@@ -14,6 +14,11 @@
             url = "github:notashelf/nvf";
             inputs.nixpkgs.follows = "nixpkgs";
         };
+
+        nixcord = {
+            url = "github:4evy/nixcord";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
     };
 
     outputs = {
@@ -21,6 +26,7 @@
         nixpkgs-unstable,
         home-manager,
         nvf,
+        nixcord,
         ...
     }:
         let
@@ -43,6 +49,7 @@
                             users.${username} = import ./hosts/${hostName}/home;
                             sharedModules = [
                                 ./home/common
+                                nixcord.homeModules.nixcord
                                 nvf.homeModules.default
                             ];
                         };

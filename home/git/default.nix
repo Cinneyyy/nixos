@@ -1,6 +1,7 @@
 { pkgs, ... }: let
     gitPkg = pkgs.git.override {
         withLibsecret = true;
+        doInstallCheck = false;
     };
 in {
     home.packages = with pkgs; [

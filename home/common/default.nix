@@ -10,10 +10,10 @@ in {
         ../hyfetch
         ../proton-vpn
         ../qbittorrent
-        ../cinny
         ../git
         ../theme
         ../packages/common
+        ../nixcord
     ];
 
     home = {
