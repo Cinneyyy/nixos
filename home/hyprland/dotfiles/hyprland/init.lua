@@ -8,6 +8,7 @@ require("hyprland/shortcuts")
 require("hyprland/workspaces")
 require("hyprland/window_rules")
 require("hyprland/theme")
+require("hyprland/wallpaper")
 
 hl.monitor({
     output = "",
