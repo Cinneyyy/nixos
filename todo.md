@@ -13,7 +13,6 @@
 - nvim, dont expand comment prefix on o/O
 - file chooser/picker
 - nvim: rename file/dir without arrow keys to move.
-- fix nvf java
 - hyprland: fix cursor not being locked into game windows after update 🫩
 
 # Quickshell

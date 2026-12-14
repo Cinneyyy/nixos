@@ -60,10 +60,9 @@ _:
             dap.enable = true;
         };
 
-        # TODO: java at it again with its dependency errors.
-        # java = {
-        #     enable = true;
-        #     dap.enable = true;
-        # };
+        java = {
+            enable = true;
+            dap.enable = true;
+        };
     };
 }
