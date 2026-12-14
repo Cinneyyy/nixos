@@ -3,6 +3,7 @@ _: {
         ./cursor.nix
 
         ./wallpapers.nix
+        ./meow.nix
 
         ./gtk.nix
         ./qt.nix
