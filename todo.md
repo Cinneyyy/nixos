@@ -1,16 +1,11 @@
 # Todo
-- wallpaper (themes)
+- themes
 - pixel measure tool
-- document all shortcuts / actions
 - declarative configs for steam (!!), whatsapp, discord, firefox/browser, signal
 - kitty fancy autocompletion // fish?
 - fix c and qml lsp
 - nvim multicursor
-- wallpaper only on empty screen
-- (laptop) hibernate
-- fix keychain issues
 - move tlp / hypridle / etc. out of host-specific configs and just import them there
-- nvim, dont expand comment prefix on o/O
 - file chooser/picker
 - nvim: rename file/dir without arrow keys to move.
 - hyprland: fix cursor not being locked into game windows after update 🫩

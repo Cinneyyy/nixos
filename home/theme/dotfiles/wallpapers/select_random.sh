@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+exec 9>/tmp/hyprpaper-wallpaper.lock
+flock 9
+
 monitor="$1"
 
 wallpapers=(~/.theme/wallpapers/img/*)
