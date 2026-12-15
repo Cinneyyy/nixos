@@ -2,6 +2,13 @@ _: {
     programs.bash = {
         enable = true;
         historyFileSize = 100000;
+        shellOptions = [
+            "histappend"
+            "extglob"
+            "globstar"
+            "checkjobs"
+            "autocd"
+        ];
         shellAliases = {
             nrs = "sudo nixos-rebuild switch --flake ~/nixos";
 
@@ -33,14 +40,6 @@ _: {
             ":3" = "~/.theme/meow/play.sh";
         };
         bashrcExtra = ''
-            if [ "$EUID" -eq 0 ]; then
-                __prompt_color='\033[1;31m'
-            else
-                __prompt_color='\033[1;32m'
-            fi
-
-            PS1="\n\[$__prompt_color\][\t \u@\H \w]\$\[\033[0m\] "
-
             ffmeta() {
                 ffmpeg -i "$1" -c copy -metadata title="$2" -metadata comment="" "$3"
             }
@@ -51,6 +50,7 @@ _: {
 
             eval "$(zoxide init bash)"
         ''
+            + "\n" + builtins.readFile ./bashrc-scripts/ps1.sh
             + "\n" + builtins.readFile ./bashrc-scripts/cd-stack.sh
             + "\n" + builtins.readFile ./bashrc-scripts/fclipboard.sh
         ;
