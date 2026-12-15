@@ -18,7 +18,7 @@ hl.monitor({
 
 -- Power shortcuts.
 hl.bind("SUPER + INSERT", hl.dsp.exec_cmd(
-    [[cvlc ~/.config/quickshell/sounds/cats/$(($RANDOM%8)).mp3 --gain 0.33 --play-and-exit]]
+    [[~/.theme/meow/play.sh]]
 ))
 hl.bind("SUPER + HOME", hl.dsp.exec_cmd(
     [[hyprshutdown -t "Shutting down..." -p "shutdown now"]]
