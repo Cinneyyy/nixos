@@ -10,6 +10,7 @@
 - nvim: rename file/dir without arrow keys to move.
 - hyprland: fix cursor not being locked into game windows after update 🫩
 - KDE connect
+- libsecret acts funny when suspending
 
 # Quickshell
 - document all shortcuts / actions
