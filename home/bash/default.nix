@@ -51,6 +51,8 @@ _: {
 
             eval "$(zoxide init bash)"
         ''
-        + "\n" + builtins.readFile ./bashrc-scripts/cd-stack.sh;
+            + "\n" + builtins.readFile ./bashrc-scripts/cd-stack.sh
+            + "\n" + builtins.readFile ./bashrc-scripts/fclipboard.sh
+        ;
     };
 }
