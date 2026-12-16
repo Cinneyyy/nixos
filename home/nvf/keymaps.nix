@@ -39,10 +39,15 @@ _:
         { mode = "n"; key = "<space>tt"; action = ":TypstPreview<cr>"; }
         { mode = "n"; key = "<space>ts"; action = ":Screenkey<cr>"; }
 
-        # Delete parentheses without content.
+        # Delete „[o]nly“ parentheses without content.
         { mode = "n"; key = "do("; action = "yi(va(p"; }
         { mode = "n"; key = "do{"; action = "yi{va{p"; }
         { mode = "n"; key = "do["; action = "yi[va[p"; }
         { mode = "n"; key = "do<"; action = "yi<va<p"; }
+        { mode = "n"; key = "do\""; action = "yi\"\"_ca\"<space><esc>p"; }
+        { mode = "n"; key = "do'"; action = "yi'\"_ca'<space><esc>p"; }
+
+        # Insert tab in normal mode.
+        { mode = "n"; key = "<tab>"; action = "i<tab><esc>l"; }
     ];
 }
