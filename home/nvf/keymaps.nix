@@ -48,6 +48,6 @@ _:
         { mode = "n"; key = "do'"; action = "yi'\"_ca'<space><esc>p"; }
 
         # Insert tab in normal mode.
-        { mode = "n"; key = "<tab>"; action = "i<tab><esc>l"; }
+        { mode = "n"; key = "<c-n>"; action = "i<tab><esc>l"; noremap = false; }
     ];
 }
