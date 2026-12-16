@@ -4,7 +4,7 @@ _:
     programs.nvf.settings.vim.opts = {
         # Line numbers.
         number = true;
-        relativenumber = false;
+        relativenumber = true;
 
         # Case insensitive search, unless an uppercase letter is present.
         ignorecase = true;
