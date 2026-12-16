@@ -3,7 +3,7 @@ local hl = hl
 hl.on("hyprland.start", function ()
     local programs = {
         "quickshell",
-        "hyprpaper",
+        "hyprpaper & disown",
 
         "discord",
         "steam",

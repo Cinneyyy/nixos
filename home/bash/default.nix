@@ -27,6 +27,7 @@ _: {
             gstatus = "git status";
             gdiff = "git diff";
             gclone = "git clone";
+            glog = "git log";
 
             nv = "nvim .";
             bashh = "nvim ~/.bash_history";
