@@ -5,7 +5,7 @@ __do_cycle() {
         # accnt backgr field  text   muted
         "fd77d7 141221 1e1d2f eef5fd 464960" # chaos theory
         "d79921 282828 212121 ebdbb2 4d4742" # gruvbox
-        "ec4c56 242933 1c222d f6f0e9 444b59" # bushido
+        "ec4c56 242933 1c222d f6d0c0 444b59" # bushido
         "41ce5c 212830 141b23 ccdae6 555f64" # github
         "ff3a32 1a0b0c 0e0506 ffaaaa 92671d" # red dragon
         "4a6fb5 191826 1e1f2f aaaacc 3a4863" # drowning
