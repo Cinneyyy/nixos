@@ -4,6 +4,7 @@ _: {
 
         ./wallpapers.nix
         ./meow.nix
+        ./colors.nix
 
         ./gtk.nix
         ./qt.nix

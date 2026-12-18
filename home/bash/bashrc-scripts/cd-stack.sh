@@ -11,7 +11,7 @@ ls-post-cd() {
     local max_items=24
 
     local ls_item_count
-    ls_item_count=$(ls -A | wc -l)
+    ls_item_count=$(ls -A 2>/dev/null | wc -l)
 
     if [[ $ls_item_count -lt $max_items ]]; then
         ls --color -pA
