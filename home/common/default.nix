@@ -14,6 +14,7 @@ in {
         ../theme
         ../packages/common
         ../nixcord
+        ../quickshell
     ];
 
     home = {

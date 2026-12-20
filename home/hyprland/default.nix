@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{ pkgs, ... }: {
     imports = [
         ./hyprlock.nix
         ./hyprpaper.nix
@@ -10,7 +8,6 @@
         hyprpolkitagent
         hyprshutdown
         libnotify
-        quickshell
         grim
         grimblast
         slurp
