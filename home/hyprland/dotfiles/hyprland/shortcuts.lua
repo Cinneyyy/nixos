@@ -29,6 +29,9 @@ osExec("B",
     [[| wl-copy -n]]
 )
 
+-- Theme.
+osExec("udiaeresis", "/home/colin/.theme/cycle.sh")
+
 -- Window actions.
 osDsp("A", hl.dsp.window.close())
 osDsp("Z", hl.dsp.window.fullscreen())

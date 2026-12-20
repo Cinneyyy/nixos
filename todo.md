@@ -1,5 +1,4 @@
 # Todo
-- themes
 - pixel measure tool
 - declarative configs for steam (!!), whatsapp, discord, firefox/browser, signal
 - kitty fancy autocompletion // fish?
