@@ -11,6 +11,7 @@
 - hyprland: fix cursor not being locked into game windows after update 🫩
 - KDE connect
 - libsecret acts funny when suspending
+- ~/.gvfs
 
 # Quickshell
 - document all shortcuts / actions

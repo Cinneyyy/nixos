@@ -1,11 +1,11 @@
 _: {
-    nix.settings.auto-optimise-store = true;
+    nix.settings.auto-optimise-store = false;
 
     programs.nh = {
         enable = true;
         clean = {
-            enable = true;
-            extraArgs = "--keep 3";
+            enable = false;
+            extraArgs = "--keep 1";
         };
     };
 }
