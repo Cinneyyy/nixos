@@ -6,6 +6,9 @@ Rectangle {
     property color iconColor: root.theme.accentPrimary;
     property bool dndActive: false;
     property bool caffeineActive: false;
+    required property bool dndVisible;
+    required property bool caffeineVisible;
+    required property bool themeVisible;
 
     height: 24;
     width: togglesContent.width;
@@ -17,16 +20,29 @@ Rectangle {
         spacing: -6;
 
         DoNotDisturbModule {
-            active: dndActive;
+            visible: dndVisible;
+            active: dndActive && dndVisible;
             background: false;
         }
 
-        Seperator { }
+        Seperator {
+            visible: dndVisible && (caffeineVisible || themeVisible);
+        }
 
         CaffeineModule {
-            active: caffeineActive;
+            visible: caffeineVisible;
+            active: caffeineActive && caffeineVisible;
             background: false;
             window: window;
+        }
+
+        Seperator {
+            visible: caffeineVisible && themeVisible;
+        }
+
+        ThemeModule {
+            active: themeVisible;
+            background: false
         }
     }
 }
