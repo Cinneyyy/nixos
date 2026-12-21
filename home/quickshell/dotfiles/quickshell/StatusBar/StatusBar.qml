@@ -148,16 +148,17 @@ Scope {
                     // CaffeineModule {
                     //     window: statusBarWindow;
                     // }
-                    TogglesModule {
-                        dndVisible: false;
-                        caffeineVisible: true;
-                        themeVisible: true;
-
-                        dndActive: false;
-                        caffeineActive: false;
-
-                        window: statusBarWindow;
-                    }
+                    ThemeModule { }
+                    // TogglesModule {
+                    //     dndVisible: false;
+                    //     caffeineVisible: true;
+                    //     themeVisible: true;
+                    //
+                    //     dndActive: false;
+                    //     caffeineActive: false;
+                    //
+                    //     window: statusBarWindow;
+                    // }
                     BrightnessModule { } // Hidden if not supported.
                     VolumeModule {
                         volumeMixer: volMixer;
