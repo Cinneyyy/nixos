@@ -29,3 +29,8 @@ fmove() {
 
     mv "$(wl-paste)" "$file_name"
 }
+
+ffcopy() {
+    fcopy "$1"
+    wl-copy < "$(wl-paste)"
+}
