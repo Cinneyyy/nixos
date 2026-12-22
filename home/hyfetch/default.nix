@@ -31,9 +31,7 @@
 
         bash.shellAliases = {
             ff = "fastfetch --logo windows";
-            fff = "fastfetch";
             hf = "hyfetch --distro windows";
-            hff = "hyfetch";
         };
     };
 }
