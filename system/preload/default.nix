@@ -10,8 +10,8 @@ in {
         };
 
         script = ''
-            ln -s /home/${username}/fs/alpha/docs/ /home/${username}/docs/
-            ln -s /home/${username}/fs/alpha/projects/ /home/${username}/proj/
+            ln -s /home/${username}/fs/alpha/docs/ /home/${username}/docs
+            ln -s /home/${username}/fs/alpha/projects/ /home/${username}/proj
         '';
     };
 }

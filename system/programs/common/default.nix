@@ -5,5 +5,6 @@ _: {
         ../firefox
         ../localsend
         ../steam
+        ../kde-connect
     ];
 }
