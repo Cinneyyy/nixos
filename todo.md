@@ -3,18 +3,16 @@
 - declarative configs for steam (!!), whatsapp, discord, firefox/browser, signal
 - kitty fancy autocompletion // fish?
 - fix c and qml lsp
-- nvim multicursor
 - move tlp / hypridle / etc. out of host-specific configs and just import them there
 - file chooser/picker
 - nvim: rename file/dir without arrow keys to move.
 - hyprland: fix cursor not being locked into game windows after update 🫩
 - KDE connect
 - libsecret acts funny when suspending
-- ~/.gvfs
+- mkOutOfStoreSymlink for hyprland, quickshell, wallpapers
 
 # Quickshell
 - document all shortcuts / actions
-- theme switcher
 - app launcher & switcher
 - clipboard history
 - gpu/fan/temp resource stats

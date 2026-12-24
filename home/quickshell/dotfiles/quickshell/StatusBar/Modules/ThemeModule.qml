@@ -18,7 +18,7 @@ Rectangle {
     Text {
         anchors.centerIn: parent;
         text: "󰏘";
-        font.pixelSize: theme.iconFontSize;
+        font.pixelSize: theme.iconFontSize + 2;
         font.family: theme.iconFont;
         color: iconColor;
     }
