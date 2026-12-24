@@ -9,11 +9,12 @@ Singleton {
 
     function format(name) {
         // Steam removed the steam_app_xxx class name :pensive:
-        // if(name.startsWith("steam_app_")) {
-        //     const id = /steam_app_([0-9]+)/.exec(name)[1];
-        //     let path = `/home/colin/fs/alpha/steam/steamapps/appmanifest_${id}.acf`
-        //     steamNameExtractor.exec(["cat", path]); 
-        // }
+        if(name.startsWith("steam_app_")) {
+            const id = /steam_app_([0-9]+)/.exec(name)[1];
+            let path = `/home/colin/fs/alpha/steam/steamapps/appmanifest_${id}.acf`
+            steamNameExtractor.exec(["cat", path]); 
+            return;
+        }
 
         if(name.includes("-")) {
             name = name.split("-")[0]; // e.g. signal-desktop
@@ -26,15 +27,15 @@ Singleton {
         formattedAppName = name;
     }
 
-    // Process {
-    //     id: steamNameExtractor;
-    //     stdout: StdioCollector {
-    //         onStreamFinished: {
-    //             const match = /"name"\s+"([^"]+)"/.exec(text);
-    //             if(match) {
-    //                 formattedAppName = match[1];
-    //             }
-    //         }
-    //     }
-    // }
+    Process {
+        id: steamNameExtractor;
+        stdout: StdioCollector {
+            onStreamFinished: {
+                const match = /"name"\s+"([^"]+)"/.exec(text);
+                if(match) {
+                    formattedAppName = match[1];
+                }
+            }
+        }
+    }
 }
